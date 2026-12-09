@@ -1,0 +1,35 @@
+# NEXORA X1 materials
+newmtl matte_black
+Ka 0.020 0.025 0.028
+Kd 0.055 0.070 0.075
+Ks 0.180 0.205 0.210
+Ns 42.0
+illum 2
+
+newmtl soft_cushion
+Ka 0.015 0.020 0.021
+Kd 0.105 0.125 0.130
+Ks 0.070 0.080 0.082
+Ns 18.0
+illum 2
+
+newmtl brushed_silver
+Ka 0.160 0.175 0.180
+Kd 0.480 0.540 0.550
+Ks 0.780 0.820 0.820
+Ns 110.0
+illum 2
+
+newmtl inner_graphite
+Ka 0.008 0.010 0.012
+Kd 0.018 0.025 0.028
+Ks 0.100 0.120 0.125
+Ns 35.0
+illum 2
+
+newmtl mint_accent
+Ka 0.060 0.180 0.150
+Kd 0.200 0.690 0.570
+Ks 0.450 0.800 0.700
+Ns 85.0
+illum 2
