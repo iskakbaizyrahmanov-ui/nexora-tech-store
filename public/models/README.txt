@@ -1,3 +1,4 @@
-3D asset: headphones.obj + headphones.mtl
-The model is a custom educational OBJ mesh prepared for this NEXORA project.
-Keep both files in this folder. The OBJ file references headphones.mtl by name.
+NEXORA — локальные учебные 3D-ассеты OBJ + MTL.
+headphones — модель из исходного проекта пользователя.
+speaker, watch, phone, laptop, mouse, keyboard, camera — оригинальные стилизованные модели, созданные специально для этой учебной витрины. Исходный генератор: scripts/generate-models.mjs.
+Модели не скачивались с TurboSquid или другого внешнего каталога. Если преподаватель требует именно скачанную готовую модель, необходимо согласовать оригинальные ассеты или заменить хотя бы одну пару OBJ/MTL на скачанную модель с подходящей лицензией.

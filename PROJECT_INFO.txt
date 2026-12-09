@@ -1,15 +1,7 @@
-NEXORA TECH STORE
-
-Stack: React, TypeScript, Vite, Three.js.
-3D model: public/models/headphones.obj + headphones.mtl.
-3D loading: MTLLoader + OBJLoader.
-Controls: OrbitControls.
-
-Start on Windows:
-  npm.cmd install
-  npm.cmd run dev
-
-Build:
-  npm.cmd run build
-
-This is a frontend learning/demo project. The cart and checkout are local UI only; no backend, payment provider or real order submission is connected.
+NEXORA TECH STORE — 8 interactive products
+React + TypeScript + Vite + Three.js
+Models: public/models/*.obj + *.mtl
+Loaders: MTLLoader, OBJLoader; controls: OrbitControls.
+Start: npm install; npm run dev
+Validate: npm run check:models; npm run build
+Local demo store; no backend, payments or real order submission.
